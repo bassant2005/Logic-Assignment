@@ -1,0 +1,42 @@
+Logical Representation: Propositional Logic (PL)
+
+FACTS:
+- The five inhabitants are Omar, Salma, Youssef, Laila, and Nour.
+- Each inhabitant is either a Knight or a Knave, but not both.
+
+RULES:
+- Exactly one person ate the cake.
+- The person who ate the cake is a Knave.
+- A Knight's statement is always true.
+- A Knave's statement is always false.
+
+CNF KNOWLEDGE BASE:
+(E_O OR E_S OR E_Y OR E_L OR E_N)
+(NOT E_O OR NOT E_S)
+(NOT E_O OR NOT E_Y)
+(NOT E_O OR NOT E_L)
+(NOT E_O OR NOT E_N)
+(NOT E_S OR NOT E_Y)
+(NOT E_S OR NOT E_L)
+(NOT E_S OR NOT E_N)
+(NOT E_Y OR NOT E_L)
+(NOT E_Y OR NOT E_N)
+(NOT E_L OR NOT E_N)
+(NOT E_O OR NOT K_O)
+(NOT E_S OR NOT K_S)
+(NOT E_Y OR NOT K_Y)
+(NOT E_L OR NOT K_L)
+(NOT E_N OR NOT K_N)
+(NOT K_O OR E_S OR E_O)
+(K_O OR NOT E_S)
+(K_O OR NOT E_O)
+(NOT K_S OR NOT E_N)
+(K_S OR E_N)
+(NOT K_Y OR K_O)
+(K_Y OR NOT K_O)
+(NOT K_L OR E_L OR K_S)
+(K_L OR NOT E_L)
+(K_L OR NOT K_S)
+(NOT K_N OR NOT K_Y OR NOT K_L)
+(K_N OR K_Y)
+(K_N OR K_L)
